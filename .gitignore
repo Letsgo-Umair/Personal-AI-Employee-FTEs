@@ -1,0 +1,70 @@
+# AI Employee - Secrets & Sensitive Files
+# ==========================================
+
+# OAuth Tokens & Credentials
+credentials.json
+AI_Employee_Vault/.token.json
+AI_Employee_Vault/.gmail_processed_ids
+AI_Employee_Vault/.linkedin_processed
+AI_Employee_Vault/.linkedin_session/
+AI_Employee_Vault/.linkedin_chrome_profile/
+
+# Environment Files
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Browser Sessions & Temporary Data
+AI_Employee_Vault/.playwright/
+*.session/
+*.session.json
+
+# Debug Screenshots
+debug_*.png
+debug_*.jpg
+debug_*.jpeg
+
+# Logs (may contain sensitive data)
+logs/
+AI_Employee_Vault/Logs/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+package-lock.json
+
+# Temporary Files
+*.tmp
+*.bak
+*.tmp.*
+
+# Qwen Code
+.qwen/settings.json
