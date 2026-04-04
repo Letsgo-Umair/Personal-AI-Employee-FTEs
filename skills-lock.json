@@ -1,10 +1,50 @@
 {
-  "version": 1,
+  "version": 2,
+  "tier": "silver",
   "skills": {
     "browsing-with-playwright": {
       "source": "bilalmk/todo_correct",
       "sourceType": "github",
-      "computedHash": "f73daf75e38650c202e61f652a26578db157f8423e8bcf283bcd93b441641461"
+      "computedHash": "f73daf75e38650c202e61f652a26578db157f8423e8bcf283bcd93b441641461",
+      "description": "Browser automation using Playwright MCP"
+    },
+    "email-mcp": {
+      "source": "local",
+      "sourceType": "file",
+      "path": ".qwen/skills/email-mcp",
+      "description": "Gmail API integration for sending/drafting emails"
+    },
+    "gmail-watcher": {
+      "source": "local",
+      "sourceType": "file",
+      "path": "watchers/gmail_watcher.py",
+      "description": "Monitors Gmail for important messages"
+    },
+    "linkedin-watcher": {
+      "source": "local",
+      "sourceType": "file",
+      "path": "watchers/linkedin_watcher.py",
+      "description": "Monitors LinkedIn for engagement and posts content"
+    },
+    "hitl-approval-workflow": {
+      "source": "local",
+      "sourceType": "file",
+      "path": "scripts/hitl_executor.py",
+      "description": "Human-in-the-loop approval workflow"
+    },
+    "plan-creator": {
+      "source": "local",
+      "sourceType": "file",
+      "path": "scripts/plan_creator.py",
+      "description": "Creates Plan.md files for Qwen Code reasoning loop"
     }
-  }
+  },
+  "silver_tier_features": {
+    "watchers": ["filesystem", "gmail", "linkedin"],
+    "mcp_servers": ["email-mcp", "browser-mcp"],
+    "approval_workflow": true,
+    "scheduling": true,
+    "plan_generation": true
+  },
+  "last_updated": "2026-03-29"
 }

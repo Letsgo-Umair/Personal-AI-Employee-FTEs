@@ -1,89 +1,98 @@
 ---
-last_updated: 2026-03-29T16:23:31.352104
-status: active
+last_updated: 2026-04-04T22:50:11
+generated_by: Qwen Code
 ---
 
 # 📊 AI Employee Dashboard
 
-> **Tagline:** Your life and business on autopilot. Local-first, agent-driven, human-in-the-loop.
+## Current Status
 
----
+| Metric | Count |
+|--------|-------|
+| 📥 Inbox | 0 |
+| ⚠️ Needs Action | 0 |
+| 🔄 In Progress | 0 |
+| ⏳ Pending Approval | 9 |
+| ✅ Done | 17 |
+| 📋 Plans (completed) | 11 |
 
-## 🎯 Quick Status
+## Recent Activity
 
-| Metric | Value | Status |
-|--------|-------|--------|
-| **Pending Actions** | 1 |
-| **Pending Approvals** | 0 | ✅ Clear |
-| **Tasks Completed Today** | 0 | - |
-| **Tasks Completed This Week** | 0 | - |
+### Last Processed: 2026-04-04 22:50:11
 
----
-
-## 📥 Inbox Status
-
-- **Inbox Items:** 0
-- **Needs Action:** 0
-- **In Progress:** 0
-
----
-
-## 💰 Financial Summary
-
-### This Month
-| Category | Amount |
-|----------|--------|
-| Revenue | $0.00 |
-| Expenses | $0.00 |
-| Net | $0.00 |
-
-### Pending Payments
-*No pending payments*
-
----
-
-## 📋 Active Projects
-
-| Project | Status | Due Date | Progress |
-|---------|--------|----------|----------|
-| *No active projects* | - | - | - |
-
----
-
-## ⏳ Pending Approvals
-
-*No items awaiting approval*
-
----
-
-## ✅ Recent Activity
-
-| Date | Action | Status |
+| Item | Action | Status |
 |------|--------|--------|
-| *No recent activity* | - | - |
+| EMAIL_Greetings_19d5998e7acfa578 | Approval created, moved to Done | ✅ |
+| EMAIL_Fwd_Day_19d598a0e3cbe706 | Approval created, moved to Done | ✅ |
+| EMAIL_Fwd_Greetings_19d598a974997e88 | Approval created, moved to Done | ✅ |
+| EMAIL_Day_19d5945df8f3e64e | Approval created, moved to Done | ✅ |
+| EMAIL_Field_Knowledge_19d591ae62f30dfe | Approval created | ⏳ |
+
+## Pending Items Requiring Attention
+
+### Pending Approval
+- `APPROVAL_EMAIL_Greetings_19d5998e7acfa578_20260404_225002.md`
+  - Action: Reply to cobrafreefiredance@gmail.com (greeting response)
+  - Subject: Re: Greetings
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Fwd_Day_19d598a0e3cbe706_20260404_223941.md`
+  - Action: Reply to cobrafreefiredance@gmail.com (casual "how is the day going?")
+  - Subject: Re: Day
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Fwd_Greetings_19d598a974997e88_20260404_223942.md`
+  - Action: Reply to cobrafreefiredance@gmail.com (casual "how are you?")
+  - Subject: Re: Greetings
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Day_19d5945df8f3e64e_20260404_211639.md`
+  - Action: Reply to cobrafreefiredance@gmail.com (casual "how is the day going?")
+  - Subject: Re: Day
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Field_Knowledge_19d591ae62f30dfe_20260404_210921.md`
+  - Action: Reply to cobrafreefiredance@gmail.com about AI job trends
+  - Subject: Re: Field Knowledge
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Field_Knowledge_19d591ae62f30dfe_20260404_205956.md`
+  - Action: Reply to cobrafreefiredance@gmail.com
+  - Subject: Re: Field Knowledge
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Greetings_19d58a557a21f4ad_20260404_210008.md`
+  - Action: Reply to cobrafreefiredance@gmail.com
+  - Subject: Re: Greetings
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_Reply_Field_Knowledge_20260404.md`
+  - Action: Reply to cobrafreefiredance@gmail.com
+  - Subject: Re: Field Knowledge
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+- `APPROVAL_EMAIL_Urgent_ Invoice payment needed_19d587da962cdb80_20260404_202230.md`
+  - Action: Reply to cobrafreefiredance@gmail.com
+  - Subject: Re: Urgent: Invoice payment needed
+  - **Requires human approval before sending**
+  - **To Approve:** Move to `/Approved/` folder
+  - **To Reject:** Move to `/Rejected/` folder
+
+## Processing History
+
+| Date | Items Processed | Moved to Done | Approvals Created |
+|------|----------------|---------------|-------------------|
+| 2026-04-04 | 23 | 14 | 12 |
 
 ---
 
-## 📝 Today's Tasks
-
-- [ ] Review dashboard
-- [ ] Process any pending approvals
-
----
-
-## 🚨 Alerts
-
-*No active alerts*
-
----
-
-## 🔗 Quick Links
-
-- [[Company_Handbook]] - Rules of Engagement
-- [[Business_Goals]] - Objectives and Metrics
-- [[Plans]] - Active task plans
-- [[Logs]] - Activity audit trail
-
----
-
-*Last processed by AI Employee v0.1 (Bronze Tier)*
+*Dashboard generated by Qwen Code*
+*Next update: After next processing run*

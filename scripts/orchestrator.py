@@ -148,25 +148,77 @@ items_count: {len(pending)}
 
 ## Instructions for Qwen
 
-1. Read each file in the Needs_Action folder listed above
-2. Analyze the content and determine required actions
-3. Check Company_Handbook.md for rules of engagement
-4. Create a plan for each item
-5. For actions requiring approval, create files in /Pending_Approval/
-6. For simple categorizations, move directly to /Done/
-7. Update Dashboard.md with summary of actions taken
+You have full permission to read/write/move files in this vault. Use the `-y` flag when running Qwen to enable automatic tool execution.
+
+### Step 1: Read Each File
+Read all files in the Needs_Action folder listed above.
+
+### Step 2: Analyze and Take Action
+For each item, determine what action is needed based on the Company_Handbook.md rules.
+
+### Step 3: Execute Actions Using Task Executor
+
+**IMPORTANT:** Use the task_executor.py script (located at `../scripts/task_executor.py`) to perform file operations via shell commands.
+
+#### To Move a File to Done:
+Run this shell command:
+```
+python ../scripts/task_executor.py . move --from "Needs_Action/FILENAME.md" --to "Done/FILENAME.md"
+```
+
+#### To Create an Approval Request (for sensitive actions):
+Run this shell command:
+```
+python ../scripts/task_executor.py . create-approval --file "FILENAME.md" --action "send_email" --to "recipient@email.com" --subject "Subject" --body "Email body"
+```
+
+#### To Create Any File:
+Use the write_file tool to create files, for example:
+```
+write_file("Plans/PROCESS_test.md", "# Content here")
+```
+
+#### To List Folder Contents:
+Run this shell command:
+```
+python ../scripts/task_executor.py . list --folder "Needs_Action"
+```
+
+### Decision Rules:
+
+1. **Simple items** (test files, old files, low priority):
+   - Move directly to /Done/ using task_executor.py shell command
+
+2. **Items requiring approval** (emails to send, payments, financial actions):
+   - Create approval request in /Pending_Approval/ using task_executor.py create-approval command
+
+3. **Complex tasks**:
+   - Create a plan file in /Plans/ using write_file tool
+   - Keep the original file in /Needs_Action/ for further processing
 
 ## Completion Criteria
 
-- [ ] All listed items have been processed
-- [ ] Plans created for complex tasks
-- [ ] Approval requests created where needed
-- [ ] Simple items moved to /Done/
-- [ ] Dashboard.md updated
+After processing ALL items, you MUST:
+- [ ] Move simple items to /Done/ using task_executor.py
+- [ ] Create approval requests for sensitive actions using task_executor.py
+- [ ] Update Dashboard.md with summary of actions taken
+
+## Completion Signal
+
+When all items are processed, output:
+```
+<promise>TASK_COMPLETE</promise>
+```
+
+Include a summary of what you did:
+- Files moved to Done: X
+- Approval requests created: X
+- Plans created: X
 
 ---
 
 *Created by Orchestrator - Ready for Qwen Code processing*
+*Run Qwen with -y flag: qwen -y "Process the items..."*
 '''
 
         prompt_file.write_text(content)
@@ -182,9 +234,13 @@ items_count: {len(pending)}
         print(f'{"="*60}')
         print(f'Found {len(pending)} items in Needs_Action')
         print(f'Processing request created: {prompt_file}')
+        print(f'\n⚠️  IMPORTANT: Use -y flag (YOLO mode) to allow file operations!')
         print(f'\nTo process, run:')
         print(f'  cd "{self.vault_path}"')
-        print(f'  qwen "Process the items in /Plans/PROCESS_*.md"')
+        print(f'  qwen -y "Process the items in /Plans/PROCESS_*.md"')
+        print(f'\nQwen Code will use task_executor.py to:')
+        print(f'  - Move files to /Done/')
+        print(f'  - Create approval requests in /Pending_Approval/')
         print(f'{"="*60}\n')
     
     def process_approved(self):

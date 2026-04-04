@@ -1,0 +1,31 @@
+# AI Employee Scheduling
+# Edit with: crontab -e
+
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+MAILTO=you@example.com
+
+# ===== WATCHERS =====
+# Start watchers at system boot (use with nohup or systemd in production)
+# @reboot cd /path/to/project && nohup python watchers/filesystem_watcher.py /path/to/vault &
+# @reboot cd /path/to/project && nohup python .qwen/skills/gmail-watcher/scripts/gmail_watcher.py /path/to/vault &
+
+# ===== ORCHESTRATOR =====
+# Run orchestrator every hour to process accumulated items
+0 * * * * cd /path/to/project && python scripts/orchestrator.py /path/to/vault >> logs/orchestrator.log 2>&1
+
+# ===== DAILY BRIEFING =====
+# Generate CEO briefing every morning at 7 AM
+0 7 * * * cd /path/to/vault && claude "Generate daily briefing based on Dashboard and Business_Goals" >> logs/briefing.log 2>&1
+
+# ===== HEALTH CHECK =====
+# Check if watchers are running every 5 minutes
+*/5 * * * * cd /path/to/project && python .qwen/skills/scheduler-integration/scripts/watcher_health_check.py >> logs/health.log 2>&1
+
+# ===== WEEKLY AUDIT =====
+# Run weekly business audit every Sunday at 10 PM
+0 22 * * 0 cd /path/to/project && python scripts/weekly_audit.py >> logs/audit.log 2>&1
+
+# ===== LOG ROTATION =====
+# Rotate logs monthly (optional, if not using logrotate)
+0 0 1 * * cd /path/to/project && python scripts/rotate_logs.py

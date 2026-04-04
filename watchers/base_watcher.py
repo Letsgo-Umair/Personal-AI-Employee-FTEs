@@ -111,8 +111,11 @@ class BaseWatcher(ABC):
     
     def sanitize_filename(self, name: str) -> str:
         """Sanitize a string for use in filenames."""
-        # Remove or replace problematic characters
-        invalid_chars = '<>:"/\\|？*'
+        # Remove or replace ALL Windows-invalid characters
+        invalid_chars = '<>:"/\\|?*!@#$%^&(){}[];`~'
         for char in invalid_chars:
             name = name.replace(char, '_')
-        return name.strip()
+        # Also collapse multiple spaces/underscores into one
+        import re
+        name = re.sub(r'[\s_]+', '_', name).strip('_')
+        return name[:80]  # Limit length

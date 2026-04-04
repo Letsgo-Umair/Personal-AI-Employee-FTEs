@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a5f67d3c4015659d",
+        "id": "f603f515e44e3cec",
         "type": "tabs",
         "children": [
           {
-            "id": "6cc3a8c31d77d814",
+            "id": "a77be991b263ccdd",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -183,19 +183,39 @@
       "bases:Create new base": false
     }
   },
-  "active": "6cc3a8c31d77d814",
+  "active": "a77be991b263ccdd",
   "lastOpenFiles": [
+    "Done/APPROVAL_EMAIL_test2_20260404_193833.md",
+    "Approved/APPROVAL_EMAIL_test2_20260404_193833.md",
+    "Pending_Approval/APPROVAL_EMAIL_test2_20260404_193833.md",
+    "Failed_Actions/APPROVAL_EMAIL_test_reply_20260404_193344.md",
+    "Approved/APPROVAL_EMAIL_test_reply_20260404_193344.md",
+    "Pending_Approval/APPROVAL_EMAIL_test_reply_20260404_193344.md",
+    "Dashboard.md",
+    "Needs_Action/FILE_test.md",
+    "Plans/PROCESS_20260401_012627.md",
     "Needs_Action/FILE_test_file_1.md",
+    "Needs_Action/FILE_test1.md",
+    "Needs_Action/FILE_test1.txt",
+    "Inbox/Drop/test1.txt",
+    "Inbox/test1.txt",
+    "Plans/PROCESS_20260401_012141.md",
+    "Inbox/Drop/guide_test.txt",
+    "Plans/PROCESS_20260401_012055.md",
     "Plans/PROCESS_20260329_162331.md",
+    "Plans/PROCESS_20260401_010740.md",
+    "Needs_Action/FILE_test.txt",
+    "Inbox/Drop/test.txt",
+    "Inbox/testt.txt",
     "Plans/PROCESS_20260329_161409.md",
+    "Plans/PROCESS_20260329_154853.md",
+    "Inbox/test.md",
     "Needs_Action/FILE_test_file.md",
     "Inbox/Drop/test_file.md",
     "Inbox/test_file.md",
     "Inbox/test_files.md",
     "Inbox/test_file2.md",
-    "Dashboard.md",
     "Plans/PROCESS_20260329_154915.md",
-    "Plans/PROCESS_20260329_154853.md",
     "Inbox/Drop"
   ]
 }
